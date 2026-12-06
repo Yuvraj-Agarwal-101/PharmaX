@@ -11,7 +11,7 @@ PharmaX reconciles manufacturer evidence with hospital inventory records, foreca
 Requires **Python 3.12**, **uv** (verified 0.13.5), and **Node 24** (verified 24.22.1). No NVIDIA GPU, sponsor credentials or paid inference is required.
 
 ```sh
-git clone https://github.com/sidhantjha/PharmaX.git
+git clone https://github.com/Yuvraj-Agarwal-101/PharmaX.git
 cd PharmaX
 uv sync --locked --all-groups
 node --version
@@ -254,6 +254,6 @@ docs/assets/                       Actual application screenshots and Mermaid so
 
 Priorities are authorized hospital/ERP connectivity, continuous reviewed source updates, independent pharmacy validation, and deployment/monitoring hardening. Conversational Nemotron inference is a future separately authorized integration.
 
-Sidhant is the submitting maintainer; final team roles must be confirmed in HackOS. H-MEM, adapted UI primitives and dependencies retain their upstream notices. Cursor development is user-reported, without a claimed Cursor Agent/Space XAI execution transcript. [Pre-existing work and attribution](docs/PROVENANCE.md) explain the source lineage and excluded pre-October-22 CityPulse planning material. Fresh Git history does not erase that provenance.
+PharmaX was developed jointly by **Sidhant S Jha** and **Yuvraj Agarwal**. This repository preserves the original project history; [Sidhant’s repository](https://github.com/sidhantjha/PharmaX) is configured as `upstream`. Sidhant is the submitting maintainer; final team roles must be confirmed in HackOS. H-MEM, adapted UI primitives and dependencies retain their upstream notices. Cursor development is user-reported, without a claimed Cursor Agent/Space XAI execution transcript. [Pre-existing work and attribution](docs/PROVENANCE.md) explain the source lineage and excluded pre-October-22 CityPulse planning material. Fresh Git history does not erase that provenance.
 
 [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
