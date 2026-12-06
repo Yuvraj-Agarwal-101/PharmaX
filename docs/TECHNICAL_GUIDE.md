@@ -59,7 +59,7 @@ PharmaX serves pharmacy and supply-chain operators who need to understand where 
 
 ## Demo
 
-[Watch the PharmaX demo video](https://drive.google.com/file/d/1VFFi75TyhqL5BRMRR5xzzoeVcUlHfIXi/view?usp=sharing)
+[Watch the PharmaX demo video](assets/pharmax-demo.mp4)
 
 
 <h2>Presentation</h2>

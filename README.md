@@ -6,7 +6,7 @@ PharmaX combines manufacturer evidence with hospital inventory data to forecast 
 
 Built for the **Open Agent Hackathon 2026 · Reasoning Architecture**.
 
-[Watch the demo](https://drive.google.com/file/d/1VFFi75TyhqL5BRMRR5xzzoeVcUlHfIXi/view?usp=sharing) · [Presentation](PharmaX_Hackathon_Submission_Deck_Final.pdf) · [PowerPoint](PharmaX_Hackathon_Submission_Deck_Final.pptx)
+[Watch the demo](docs/assets/pharmax-demo.mp4) · [Presentation](PharmaX_Hackathon_Submission_Deck_Final.pdf) · [PowerPoint](PharmaX_Hackathon_Submission_Deck_Final.pptx)
 
 ## What it does
 
